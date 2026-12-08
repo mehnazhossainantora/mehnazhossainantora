@@ -34,7 +34,7 @@ I am interested in interdisciplinary research and collaborative opportunities ac
 **Prairie View A&M University**, Prairie View, Texas, USA
 
 - Graduated: December 2025
-- GPA: 4.0/4.0
+
 
 ### B.Sc. in Computer Science and Engineering
 **United International University**, Dhaka, Bangladesh
