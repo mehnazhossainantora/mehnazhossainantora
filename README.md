@@ -202,15 +202,7 @@ For additional research publications and academic contributions, please visit my
 
 [![Google Scholar](https://img.shields.io/badge/View_All_Publications-Google_Scholar-4285F4?style=flat-square&logo=googlescholar&logoColor=white)](https://scholar.google.com/citations?user=jZgu--IAAAAJ&hl=en)
 
----
 
-## 🤝 Research & Collaboration
-
-I am interested in interdisciplinary research that integrates artificial intelligence, computational intelligence, and advanced engineering technologies.
-
-I welcome research collaborations across Electrical and Computer Engineering, particularly in intelligent computing, machine learning, embedded systems, cyber-physical systems, scientific computing, and data-driven engineering applications.
-
----
 
 ## 🌸 Beyond Research
 
